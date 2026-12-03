@@ -1,60 +1,58 @@
 class Solution {
 public:
 
-    vector<vector<int>>groupgraph;
     vector<vector<int>>itemgraph;
-    vector<int>itemvisited,ipathvisited;
-    vector<int>groupvisited,gpathvisited;
-    vector<int>groupOrder;
+    vector<vector<int>>groupgraph;
     vector<vector<int>>itemsingroup;
+    vector<int>itemvisited,itempathvisited;
+    vector<int>groupvisited,grouppathvisited;
+    vector<int>grouporder;
 
-    bool grouptoposort(int group){
-        groupvisited[group]=1;
-        gpathvisited[group]=1;
-
-        for(auto it:groupgraph[group]){
+    bool grouptoposort(int g){
+        groupvisited[g]=1;
+        grouppathvisited[g]=1;
+        
+        for(auto it:groupgraph[g]){
             if(!groupvisited[it]){
-                if(!grouptoposort(it)) return false;
-            }else if(gpathvisited[it]) return false;
+                if(grouptoposort(it)) return true;
+            }else if(grouppathvisited[it]) return true;
         }
-
-        gpathvisited[group]=false;
-        groupOrder.emplace_back(group);
-        return true;
+        grouppathvisited[g]=0;
+        grouporder.emplace_back(g);
+        return false;
     }
 
-    bool itemtoposort(int item,int gid,vector<int>&order,vector<int>&group){
+    bool itemtoposort(int item,int g,vector<int>&order,vector<int>&group){
         itemvisited[item]=1;
-        ipathvisited[item]=1;
-
+        itempathvisited[item]=1;
+        
         for(auto it:itemgraph[item]){
-            if(group[it]!=gid) continue;
+            if(group[it]!=g) continue;
             if(!itemvisited[it]){
-                if(!itemtoposort(it,gid,order,group)) return false;
-            }else if(ipathvisited[it]) return false;
+                if(itemtoposort(it,g,order,group)) return true;
+            }else if(itempathvisited[it]) return true;
         }
-
-        ipathvisited[item]=false;
+        itempathvisited[item]=0;
         order.emplace_back(item);
-        return true;
+        return false;
     }
 
     vector<int> sortItems(int n, int m, vector<int>& group, vector<vector<int>>& beforeItems) {
-        itemvisited.assign(n,0);
-        ipathvisited.assign(n,0);
         itemgraph.resize(n);
+        itemvisited.assign(n,0);
+        itempathvisited.assign(n,0);
 
         for(int &x:group) if(x==-1) x=m++;
 
-        groupvisited.assign(m,0);
-        gpathvisited.assign(m,0);
         groupgraph.resize(m);
         itemsingroup.resize(m);
+        groupvisited.assign(m,0);
+        grouppathvisited.assign(m,0);
         vector<int>ans;
 
         for(int i=0;i<n;i++){
-            itemsingroup[group[i]].push_back(i);
-            for(int &prev:beforeItems[i]){
+            itemsingroup[group[i]].emplace_back(i);
+            for(auto &prev:beforeItems[i]){
                 itemgraph[prev].emplace_back(i);
                 if(group[i]!=group[prev]){
                     groupgraph[group[prev]].emplace_back(group[i]);
@@ -64,22 +62,22 @@ public:
 
         for(int i=0;i<m;i++){
             if(!groupvisited[i]){
-                if(!grouptoposort(i)) return {};
+                if(grouptoposort(i)) return {};
             }
         }
 
-        reverse(groupOrder.begin(),groupOrder.end());
+        reverse(grouporder.begin(),grouporder.end());
 
-        for(auto g:groupOrder){
+        for(auto g:grouporder){
             vector<int>order;
             for(auto it:itemsingroup[g]){
-                if(itemvisited[it]) continue;
-                if(!itemtoposort(it,g,order,group)) return {};
+                if(!itemvisited[it]){
+                    if(itemtoposort(it,g,order,group)) return {};
+                }
             }
             reverse(order.begin(),order.end());
-            for(int &x:order) ans.emplace_back(x);
+            ans.insert(ans.end(),order.begin(),order.end());
         }
-
         return ans;
     }
 };
