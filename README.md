@@ -814,6 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2364-count-number-of-bad-pairs](https://github.com/suryasantosh5506/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryasantosh5506/DSA/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2405-optimal-partition-of-string](https://github.com/suryasantosh5506/DSA/tree/master/2405-optimal-partition-of-string) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/suryasantosh5506/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2512-reward-top-k-students](https://github.com/suryasantosh5506/DSA/tree/master/2512-reward-top-k-students) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/suryasantosh5506/DSA/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
@@ -899,6 +900,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2080-range-frequency-queries](https://github.com/suryasantosh5506/DSA/tree/master/2080-range-frequency-queries) |
 | [2336-smallest-number-in-infinite-set](https://github.com/suryasantosh5506/DSA/tree/master/2336-smallest-number-in-infinite-set) |
 | [2349-design-a-number-container-system](https://github.com/suryasantosh5506/DSA/tree/master/2349-design-a-number-container-system) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/suryasantosh5506/DSA/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3508-implement-router](https://github.com/suryasantosh5506/DSA/tree/master/3508-implement-router) |
 ## Divide and Conquer
@@ -1434,6 +1436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2336-smallest-number-in-infinite-set](https://github.com/suryasantosh5506/DSA/tree/master/2336-smallest-number-in-infinite-set) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/suryasantosh5506/DSA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2349-design-a-number-container-system](https://github.com/suryasantosh5506/DSA/tree/master/2349-design-a-number-container-system) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2512-reward-top-k-students](https://github.com/suryasantosh5506/DSA/tree/master/2512-reward-top-k-students) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/suryasantosh5506/DSA/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2679-sum-in-a-matrix](https://github.com/suryasantosh5506/DSA/tree/master/2679-sum-in-a-matrix) |
@@ -1506,6 +1509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2008-maximum-earnings-from-taxi](https://github.com/suryasantosh5506/DSA/tree/master/2008-maximum-earnings-from-taxi) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/suryasantosh5506/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2080-range-frequency-queries](https://github.com/suryasantosh5506/DSA/tree/master/2080-range-frequency-queries) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/suryasantosh5506/DSA/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2540-minimum-common-value](https://github.com/suryasantosh5506/DSA/tree/master/2540-minimum-common-value) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/suryasantosh5506/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -1806,6 +1810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2076-process-restricted-friend-requests](https://github.com/suryasantosh5506/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/suryasantosh5506/DSA/tree/master/2334-subarray-with-elements-greater-than-varying-threshold) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryasantosh5506/DSA/tree/master/2368-reachable-nodes-with-restrictions) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/suryasantosh5506/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/suryasantosh5506/DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -2233,6 +2238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/suryasantosh5506/DSA/tree/master/0493-reverse-pairs) |
 | [1395-count-number-of-teams](https://github.com/suryasantosh5506/DSA/tree/master/1395-count-number-of-teams) |
 | [1649-create-sorted-array-through-instructions](https://github.com/suryasantosh5506/DSA/tree/master/1649-create-sorted-array-through-instructions) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [3187-peaks-in-array](https://github.com/suryasantosh5506/DSA/tree/master/3187-peaks-in-array) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
 ## Segment Tree
@@ -2246,6 +2252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1395-count-number-of-teams](https://github.com/suryasantosh5506/DSA/tree/master/1395-count-number-of-teams) |
 | [1649-create-sorted-array-through-instructions](https://github.com/suryasantosh5506/DSA/tree/master/1649-create-sorted-array-through-instructions) |
 | [2080-range-frequency-queries](https://github.com/suryasantosh5506/DSA/tree/master/2080-range-frequency-queries) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [3187-peaks-in-array](https://github.com/suryasantosh5506/DSA/tree/master/3187-peaks-in-array) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
@@ -2271,6 +2278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2034-stock-price-fluctuation](https://github.com/suryasantosh5506/DSA/tree/master/2034-stock-price-fluctuation) |
 | [2336-smallest-number-in-infinite-set](https://github.com/suryasantosh5506/DSA/tree/master/2336-smallest-number-in-infinite-set) |
 | [2349-design-a-number-container-system](https://github.com/suryasantosh5506/DSA/tree/master/2349-design-a-number-container-system) |
+| [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [3508-implement-router](https://github.com/suryasantosh5506/DSA/tree/master/3508-implement-router) |
 ## Data Stream
 |  |
