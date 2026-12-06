@@ -1869,6 +1869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3613-minimize-maximum-component-cost](https://github.com/suryasantosh5506/DSA/tree/master/3613-minimize-maximum-component-cost) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/suryasantosh5506/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3695-maximize-alternating-sum-using-swaps](https://github.com/suryasantosh5506/DSA/tree/master/3695-maximize-alternating-sum-using-swaps) |
+| [3887-incremental-even-weighted-cycle-queries](https://github.com/suryasantosh5506/DSA/tree/master/3887-incremental-even-weighted-cycle-queries) |
 ## Matrix
 |  |
 | ------- |
@@ -2411,6 +2412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/suryasantosh5506/DSA/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/suryasantosh5506/DSA/tree/master/3607-power-grid-maintenance) |
 | [3613-minimize-maximum-component-cost](https://github.com/suryasantosh5506/DSA/tree/master/3613-minimize-maximum-component-cost) |
+| [3887-incremental-even-weighted-cycle-queries](https://github.com/suryasantosh5506/DSA/tree/master/3887-incremental-even-weighted-cycle-queries) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/suryasantosh5506/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
