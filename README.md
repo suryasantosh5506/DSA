@@ -327,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2679-sum-in-a-matrix](https://github.com/suryasantosh5506/DSA/tree/master/2679-sum-in-a-matrix) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2708-maximum-strength-of-a-group](https://github.com/suryasantosh5506/DSA/tree/master/2708-maximum-strength-of-a-group) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/suryasantosh5506/DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -1042,6 +1043,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2443-sum-of-number-and-its-reverse](https://github.com/suryasantosh5506/DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/suryasantosh5506/DSA/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/suryasantosh5506/DSA/tree/master/2698-find-the-punishment-number-of-an-integer) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 | [2745-construct-the-longest-new-string](https://github.com/suryasantosh5506/DSA/tree/master/2745-construct-the-longest-new-string) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/suryasantosh5506/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -1858,6 +1860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/suryasantosh5506/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/suryasantosh5506/DSA/tree/master/2685-count-the-number-of-complete-components) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/suryasantosh5506/DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3493-properties-graph](https://github.com/suryasantosh5506/DSA/tree/master/3493-properties-graph) |
@@ -2209,6 +2212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1627-graph-connectivity-with-threshold](https://github.com/suryasantosh5506/DSA/tree/master/1627-graph-connectivity-with-threshold) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/suryasantosh5506/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/suryasantosh5506/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 | [3044-most-frequent-prime](https://github.com/suryasantosh5506/DSA/tree/master/3044-most-frequent-prime) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3556-sum-of-largest-prime-substrings](https://github.com/suryasantosh5506/DSA/tree/master/3556-sum-of-largest-prime-substrings) |
@@ -2710,10 +2714,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/suryasantosh5506/DSA/tree/master/0365-water-and-jug-problem) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/suryasantosh5506/DSA/tree/master/0365-water-and-jug-problem) |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -2757,4 +2763,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/suryasantosh5506/DSA/tree/master/0332-reconstruct-itinerary) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suryasantosh5506/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Prime Factorization
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 <!---LeetCode Topics End-->
