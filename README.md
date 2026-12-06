@@ -521,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/suryasantosh5506/DSA/tree/master/0842-split-array-into-fibonacci-sequence) |
+| [0854-k-similar-strings](https://github.com/suryasantosh5506/DSA/tree/master/0854-k-similar-strings) |
 | [0856-score-of-parentheses](https://github.com/suryasantosh5506/DSA/tree/master/0856-score-of-parentheses) |
 | [0890-find-and-replace-pattern](https://github.com/suryasantosh5506/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -773,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-short-encoding-of-words](https://github.com/suryasantosh5506/DSA/tree/master/0820-short-encoding-of-words) |
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
+| [0854-k-similar-strings](https://github.com/suryasantosh5506/DSA/tree/master/0854-k-similar-strings) |
 | [0874-walking-robot-simulation](https://github.com/suryasantosh5506/DSA/tree/master/0874-walking-robot-simulation) |
 | [0890-find-and-replace-pattern](https://github.com/suryasantosh5506/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -1767,6 +1769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/suryasantosh5506/DSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/suryasantosh5506/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
+| [0854-k-similar-strings](https://github.com/suryasantosh5506/DSA/tree/master/0854-k-similar-strings) |
 | [0886-possible-bipartition](https://github.com/suryasantosh5506/DSA/tree/master/0886-possible-bipartition) |
 | [0919-complete-binary-tree-inserter](https://github.com/suryasantosh5506/DSA/tree/master/0919-complete-binary-tree-inserter) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
