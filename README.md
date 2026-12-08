@@ -370,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/suryasantosh5506/DSA/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suryasantosh5506/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3366-minimum-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/3366-minimum-array-sum) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/suryasantosh5506/DSA/tree/master/3462-maximum-sum-with-at-most-k-elements) |
@@ -867,6 +868,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3223-minimum-length-of-string-after-operations](https://github.com/suryasantosh5506/DSA/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/suryasantosh5506/DSA/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/suryasantosh5506/DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3412-find-mirror-score-of-a-string](https://github.com/suryasantosh5506/DSA/tree/master/3412-find-mirror-score-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/suryasantosh5506/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3493-properties-graph](https://github.com/suryasantosh5506/DSA/tree/master/3493-properties-graph) |
@@ -1064,6 +1066,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/suryasantosh5506/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/suryasantosh5506/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/suryasantosh5506/DSA/tree/master/3360-stone-removal-game) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3536-maximum-product-of-two-digits](https://github.com/suryasantosh5506/DSA/tree/master/3536-maximum-product-of-two-digits) |
@@ -1892,6 +1895,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/suryasantosh5506/DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/suryasantosh5506/DSA/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3493-properties-graph](https://github.com/suryasantosh5506/DSA/tree/master/3493-properties-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suryasantosh5506/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3607-power-grid-maintenance](https://github.com/suryasantosh5506/DSA/tree/master/3607-power-grid-maintenance) |
@@ -2246,6 +2250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/suryasantosh5506/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
 | [3044-most-frequent-prime](https://github.com/suryasantosh5506/DSA/tree/master/3044-most-frequent-prime) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3556-sum-of-largest-prime-substrings](https://github.com/suryasantosh5506/DSA/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/suryasantosh5506/DSA/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
@@ -2756,11 +2761,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/suryasantosh5506/DSA/tree/master/0365-water-and-jug-problem) |
 | [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/suryasantosh5506/DSA/tree/master/0365-water-and-jug-problem) |
 | [2709-greatest-common-divisor-traversal](https://github.com/suryasantosh5506/DSA/tree/master/2709-greatest-common-divisor-traversal) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -2817,4 +2824,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/suryasantosh5506/DSA/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+## Least Common Multiple
+|  |
+| ------- |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 <!---LeetCode Topics End-->
