@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-query-kth-smallest-trimmed-number](https://github.com/suryasantosh5506/DSA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2364-count-number-of-bad-pairs](https://github.com/suryasantosh5506/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryasantosh5506/DSA/tree/master/2368-reachable-nodes-with-restrictions) |
+| [2382-maximum-segment-sum-after-removals](https://github.com/suryasantosh5506/DSA/tree/master/2382-maximum-segment-sum-after-removals) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/suryasantosh5506/DSA/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/suryasantosh5506/DSA/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/suryasantosh5506/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -971,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/suryasantosh5506/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/suryasantosh5506/DSA/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2256-minimum-average-difference](https://github.com/suryasantosh5506/DSA/tree/master/2256-minimum-average-difference) |
+| [2382-maximum-segment-sum-after-removals](https://github.com/suryasantosh5506/DSA/tree/master/2382-maximum-segment-sum-after-removals) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/suryasantosh5506/DSA/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/suryasantosh5506/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2615-sum-of-distances](https://github.com/suryasantosh5506/DSA/tree/master/2615-sum-of-distances) |
@@ -1876,6 +1878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2076-process-restricted-friend-requests](https://github.com/suryasantosh5506/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/suryasantosh5506/DSA/tree/master/2334-subarray-with-elements-greater-than-varying-threshold) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryasantosh5506/DSA/tree/master/2368-reachable-nodes-with-restrictions) |
+| [2382-maximum-segment-sum-after-removals](https://github.com/suryasantosh5506/DSA/tree/master/2382-maximum-segment-sum-after-removals) |
 | [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/suryasantosh5506/DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/suryasantosh5506/DSA/tree/master/2685-count-the-number-of-complete-components) |
@@ -2354,6 +2357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2034-stock-price-fluctuation](https://github.com/suryasantosh5506/DSA/tree/master/2034-stock-price-fluctuation) |
 | [2336-smallest-number-in-infinite-set](https://github.com/suryasantosh5506/DSA/tree/master/2336-smallest-number-in-infinite-set) |
 | [2349-design-a-number-container-system](https://github.com/suryasantosh5506/DSA/tree/master/2349-design-a-number-container-system) |
+| [2382-maximum-segment-sum-after-removals](https://github.com/suryasantosh5506/DSA/tree/master/2382-maximum-segment-sum-after-removals) |
 | [2424-longest-uploaded-prefix](https://github.com/suryasantosh5506/DSA/tree/master/2424-longest-uploaded-prefix) |
 | [3508-implement-router](https://github.com/suryasantosh5506/DSA/tree/master/3508-implement-router) |
 | [3607-power-grid-maintenance](https://github.com/suryasantosh5506/DSA/tree/master/3607-power-grid-maintenance) |
