@@ -574,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1324-print-words-vertically](https://github.com/suryasantosh5506/DSA/tree/master/1324-print-words-vertically) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/suryasantosh5506/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/suryasantosh5506/DSA/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/suryasantosh5506/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/suryasantosh5506/DSA/tree/master/1513-number-of-substrings-with-only-1s) |
@@ -2226,6 +2227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/suryasantosh5506/DSA/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
@@ -2235,6 +2237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0535-encode-and-decode-tinyurl](https://github.com/suryasantosh5506/DSA/tree/master/0535-encode-and-decode-tinyurl) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/suryasantosh5506/DSA/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
@@ -2288,6 +2291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/suryasantosh5506/DSA/tree/master/0796-rotate-string) |
 | [1023-camelcase-matching](https://github.com/suryasantosh5506/DSA/tree/master/1023-camelcase-matching) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [4105-repeated-string-match-ii](https://github.com/suryasantosh5506/DSA/tree/master/4105-repeated-string-match-ii) |
@@ -2866,11 +2870,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
