@@ -474,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/suryasantosh5506/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2540-minimum-common-value](https://github.com/suryasantosh5506/DSA/tree/master/2540-minimum-common-value) |
 | [2938-separate-black-and-white-balls](https://github.com/suryasantosh5506/DSA/tree/master/2938-separate-black-and-white-balls) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/suryasantosh5506/DSA/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/suryasantosh5506/DSA/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3884-first-matching-character-from-both-ends](https://github.com/suryasantosh5506/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -618,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/suryasantosh5506/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2938-separate-black-and-white-balls](https://github.com/suryasantosh5506/DSA/tree/master/2938-separate-black-and-white-balls) |
 | [2942-find-words-containing-character](https://github.com/suryasantosh5506/DSA/tree/master/2942-find-words-containing-character) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/suryasantosh5506/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/suryasantosh5506/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/suryasantosh5506/DSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -1585,6 +1587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/suryasantosh5506/DSA/tree/master/2540-minimum-common-value) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/suryasantosh5506/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3508-implement-router](https://github.com/suryasantosh5506/DSA/tree/master/3508-implement-router) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/suryasantosh5506/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -2241,6 +2244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 ## Hash Function
@@ -2253,6 +2257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 ## Enumeration
@@ -2307,6 +2312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-camelcase-matching](https://github.com/suryasantosh5506/DSA/tree/master/1023-camelcase-matching) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [4105-repeated-string-match-ii](https://github.com/suryasantosh5506/DSA/tree/master/4105-repeated-string-match-ii) |
@@ -2888,6 +2894,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
@@ -2895,11 +2902,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Suffix Array
 |  |
 | ------- |
