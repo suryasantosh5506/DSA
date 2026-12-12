@@ -558,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-camelcase-matching](https://github.com/suryasantosh5506/DSA/tree/master/1023-camelcase-matching) |
 | [1032-stream-of-characters](https://github.com/suryasantosh5506/DSA/tree/master/1032-stream-of-characters) |
 | [1041-robot-bounded-in-circle](https://github.com/suryasantosh5506/DSA/tree/master/1041-robot-bounded-in-circle) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/suryasantosh5506/DSA/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1079-letter-tile-possibilities](https://github.com/suryasantosh5506/DSA/tree/master/1079-letter-tile-possibilities) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/suryasantosh5506/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -1564,6 +1565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/suryasantosh5506/DSA/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/suryasantosh5506/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/suryasantosh5506/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/suryasantosh5506/DSA/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1208-get-equal-substrings-within-budget](https://github.com/suryasantosh5506/DSA/tree/master/1208-get-equal-substrings-within-budget) |
 | [1268-search-suggestions-system](https://github.com/suryasantosh5506/DSA/tree/master/1268-search-suggestions-system) |
@@ -1641,6 +1643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0978-longest-turbulent-subarray](https://github.com/suryasantosh5506/DSA/tree/master/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/suryasantosh5506/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/suryasantosh5506/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1052-grumpy-bookstore-owner](https://github.com/suryasantosh5506/DSA/tree/master/1052-grumpy-bookstore-owner) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/suryasantosh5506/DSA/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1208-get-equal-substrings-within-budget](https://github.com/suryasantosh5506/DSA/tree/master/1208-get-equal-substrings-within-budget) |
@@ -2242,6 +2245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/suryasantosh5506/DSA/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
@@ -2255,6 +2259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0535-encode-and-decode-tinyurl](https://github.com/suryasantosh5506/DSA/tree/master/0535-encode-and-decode-tinyurl) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/suryasantosh5506/DSA/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
@@ -2894,6 +2899,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/suryasantosh5506/DSA/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
@@ -2911,9 +2917,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/suryasantosh5506/DSA/tree/master/0686-repeated-string-match) |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Suffix Array
 |  |
 | ------- |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
+## Suffix Automaton
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
+## Suffix Tree
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/suryasantosh5506/DSA/tree/master/1044-longest-duplicate-substring) |
 <!---LeetCode Topics End-->
