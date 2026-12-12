@@ -346,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/suryasantosh5506/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2874-maximum-value-of-an-ordered-triplet-ii](https://github.com/suryasantosh5506/DSA/tree/master/2874-maximum-value-of-an-ordered-triplet-ii) |
 | [2895-minimum-processing-time](https://github.com/suryasantosh5506/DSA/tree/master/2895-minimum-processing-time) |
+| [2905-find-indices-with-index-and-value-difference-ii](https://github.com/suryasantosh5506/DSA/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/suryasantosh5506/DSA/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [2942-find-words-containing-character](https://github.com/suryasantosh5506/DSA/tree/master/2942-find-words-containing-character) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/suryasantosh5506/DSA/tree/master/2944-minimum-number-of-coins-for-fruits) |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/suryasantosh5506/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/suryasantosh5506/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2540-minimum-common-value](https://github.com/suryasantosh5506/DSA/tree/master/2540-minimum-common-value) |
+| [2905-find-indices-with-index-and-value-difference-ii](https://github.com/suryasantosh5506/DSA/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2938-separate-black-and-white-balls](https://github.com/suryasantosh5506/DSA/tree/master/2938-separate-black-and-white-balls) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/suryasantosh5506/DSA/tree/master/3722-lexicographically-smallest-string-after-reverse) |
