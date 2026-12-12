@@ -32,10 +32,14 @@ public:
         int m=B.size();
         int bi=0;
         vector<int>ans;
-        for(int &x:A){
-            while(bi<m && B[bi]<x-k) bi++;
-            if(bi<m && abs(x-B[bi])<=k){
-                ans.emplace_back(x);
+        for(int &x:A) {
+            auto it=lower_bound(B.begin(),B.end(),x-k);
+            // abs(bi-x)<=k
+            // bi-x<=+-k
+            // x-k<=bi<=x+k
+
+            if (it != B.end() && *it <= x+k) {
+                ans.push_back(x);
             }
         }
         return ans;
