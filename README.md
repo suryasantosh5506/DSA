@@ -636,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3271-hash-divided-string](https://github.com/suryasantosh5506/DSA/tree/master/3271-hash-divided-string) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/suryasantosh5506/DSA/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
+| [3303-find-the-occurrence-of-first-almost-equal-substring](https://github.com/suryasantosh5506/DSA/tree/master/3303-find-the-occurrence-of-first-almost-equal-substring) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/suryasantosh5506/DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3412-find-mirror-score-of-a-string](https://github.com/suryasantosh5506/DSA/tree/master/3412-find-mirror-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/suryasantosh5506/DSA/tree/master/3498-reverse-degree-of-a-string) |
@@ -2315,6 +2316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/suryasantosh5506/DSA/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
+| [3303-find-the-occurrence-of-first-almost-equal-substring](https://github.com/suryasantosh5506/DSA/tree/master/3303-find-the-occurrence-of-first-almost-equal-substring) |
 | [4105-repeated-string-match-ii](https://github.com/suryasantosh5506/DSA/tree/master/4105-repeated-string-match-ii) |
 ## Backtracking
 |  |
@@ -2903,6 +2905,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/suryasantosh5506/DSA/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/suryasantosh5506/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/suryasantosh5506/DSA/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3303-find-the-occurrence-of-first-almost-equal-substring](https://github.com/suryasantosh5506/DSA/tree/master/3303-find-the-occurrence-of-first-almost-equal-substring) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
