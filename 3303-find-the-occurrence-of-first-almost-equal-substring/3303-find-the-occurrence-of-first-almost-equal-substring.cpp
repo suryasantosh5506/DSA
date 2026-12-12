@@ -31,7 +31,15 @@ public:
         vector<int>right=zalgo(second);
         for(int i=0;i<=n-m;i++) {
             int L=min(m,left[m+1+i]);
-            int revIndex=n-(i+m);
+            // reverseindex=n-index-1;
+            // here the lastindex=i+m-1
+            // the last index is nothing but the last index of the substring started at i of length m
+
+            // The last index of a substring starting at i with length m is i + m - 1.
+            // When the string is reversed, an original index x moves to n - x - 1.
+            // Therefore, the reversed substring starts at:
+            int revIndex = n - (i + m - 1) - 1;
+            int revIndex=n-(i+m-1)-1;
             int R=min(m,right[m+1+revIndex]);
 
             if(L+R>=m-1) return i;
