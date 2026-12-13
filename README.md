@@ -386,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3361-shift-distance-between-two-strings](https://github.com/suryasantosh5506/DSA/tree/master/3361-shift-distance-between-two-strings) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suryasantosh5506/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3366-minimum-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/3366-minimum-array-sum) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1248,6 +1249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/suryasantosh5506/DSA/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3366-minimum-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/3366-minimum-array-sum) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3665-twisted-mirror-path-count](https://github.com/suryasantosh5506/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/suryasantosh5506/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3742-maximum-path-score-in-a-grid) |
@@ -1663,6 +1665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/suryasantosh5506/DSA/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/suryasantosh5506/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/suryasantosh5506/DSA/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/suryasantosh5506/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/suryasantosh5506/DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Sliding Window
@@ -1914,6 +1917,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/suryasantosh5506/DSA/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/suryasantosh5506/DSA/tree/master/3310-remove-methods-from-project) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3493-properties-graph](https://github.com/suryasantosh5506/DSA/tree/master/3493-properties-graph) |
 | [3607-power-grid-maintenance](https://github.com/suryasantosh5506/DSA/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/suryasantosh5506/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -2403,6 +2407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/suryasantosh5506/DSA/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [2708-maximum-strength-of-a-group](https://github.com/suryasantosh5506/DSA/tree/master/2708-maximum-strength-of-a-group) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/suryasantosh5506/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3799-word-squares-ii](https://github.com/suryasantosh5506/DSA/tree/master/3799-word-squares-ii) |
 ## Binary Search Tree
 |  |
@@ -2632,6 +2637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/suryasantosh5506/DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
+| [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 ## Game Theory
 |  |
 | ------- |
