@@ -1075,6 +1075,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/suryasantosh5506/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0640-solve-the-equation](https://github.com/suryasantosh5506/DSA/tree/master/0640-solve-the-equation) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/suryasantosh5506/DSA/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [0738-monotone-increasing-digits](https://github.com/suryasantosh5506/DSA/tree/master/0738-monotone-increasing-digits) |
 | [0877-stone-game](https://github.com/suryasantosh5506/DSA/tree/master/0877-stone-game) |
 | [0952-largest-component-size-by-common-factor](https://github.com/suryasantosh5506/DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [0991-broken-calculator](https://github.com/suryasantosh5506/DSA/tree/master/0991-broken-calculator) |
@@ -1444,6 +1445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/suryasantosh5506/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/suryasantosh5506/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0738-monotone-increasing-digits](https://github.com/suryasantosh5506/DSA/tree/master/0738-monotone-increasing-digits) |
 | [0765-couples-holding-hands](https://github.com/suryasantosh5506/DSA/tree/master/0765-couples-holding-hands) |
 | [0767-reorganize-string](https://github.com/suryasantosh5506/DSA/tree/master/0767-reorganize-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/suryasantosh5506/DSA/tree/master/0769-max-chunks-to-make-sorted) |
