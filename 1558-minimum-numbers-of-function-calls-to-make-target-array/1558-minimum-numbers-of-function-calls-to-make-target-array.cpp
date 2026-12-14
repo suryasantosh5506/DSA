@@ -9,12 +9,14 @@ public:
             while(x>0){
                 if(x%2==1){
                     ans++;
+                    x--;
+                }else{
+                    divisons++;
+                    x/=2;
                 }
-                divisons++;
-                x/=2;
             }
             maxDivisons=max(divisons,maxDivisons);
         }
-        return max(0,ans+maxDivisons-1);
+        return ans+maxDivisons;
     }
 };
