@@ -1,5 +1,6 @@
 class Solution {
 public:
+
     int n,m;
     vector<vector<int>>visited;
     vector<int>dx={-1,0,1,0};
@@ -9,15 +10,14 @@ public:
         return (i>=0 && i<n) && (j>=0 && j<m);
     }
 
-    void dfs(int i,int j,vector<vector<int>>&land){
+    void dfs(int i,int j,vector<vector<int>>&grid){
         visited[i][j]=1;
 
         for(int k=0;k<4;k++){
             int nr=i+dx[k];
             int nc=j+dy[k];
-
-            if(isvalid(nr,nc) && land[nr][nc]==1 && !visited[nr][nc]){
-                dfs(nr,nc,land);
+            if(isvalid(nr,nc) && grid[nr][nc]==1 && visited[nr][nc]==0){
+                dfs(nr,nc,grid);
             }
         }
     }
@@ -27,9 +27,10 @@ public:
         m=land[0].size();
         visited.assign(n,vector<int>(m,0));
         vector<vector<int>>ans;
+
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
-                if(!visited[i][j] && land[i][j]==1){
+                if(land[i][j]==1 && visited[i][j]==0){
                     dfs(i,j,land);
                     int r=i,c=j;
                     while(r<n && land[r][j]==1) r++;
