@@ -326,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-query-kth-smallest-trimmed-number](https://github.com/suryasantosh5506/DSA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2364-count-number-of-bad-pairs](https://github.com/suryasantosh5506/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryasantosh5506/DSA/tree/master/2368-reachable-nodes-with-restrictions) |
+| [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/suryasantosh5506/DSA/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
 | [2381-shifting-letters-ii](https://github.com/suryasantosh5506/DSA/tree/master/2381-shifting-letters-ii) |
 | [2382-maximum-segment-sum-after-removals](https://github.com/suryasantosh5506/DSA/tree/master/2382-maximum-segment-sum-after-removals) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/suryasantosh5506/DSA/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -1253,6 +1254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/suryasantosh5506/DSA/tree/master/2310-sum-of-numbers-with-units-digit-k) |
 | [2318-number-of-distinct-roll-sequences](https://github.com/suryasantosh5506/DSA/tree/master/2318-number-of-distinct-roll-sequences) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2328-number-of-increasing-paths-in-a-grid) |
+| [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/suryasantosh5506/DSA/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
 | [2370-longest-ideal-subsequence](https://github.com/suryasantosh5506/DSA/tree/master/2370-longest-ideal-subsequence) |
 | [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/suryasantosh5506/DSA/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2684-maximum-number-of-moves-in-a-grid) |
