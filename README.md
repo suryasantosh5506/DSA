@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/suryasantosh5506/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3332-maximum-points-tourist-can-earn](https://github.com/suryasantosh5506/DSA/tree/master/3332-maximum-points-tourist-can-earn) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/suryasantosh5506/DSA/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/suryasantosh5506/DSA/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3361-shift-distance-between-two-strings](https://github.com/suryasantosh5506/DSA/tree/master/3361-shift-distance-between-two-strings) |
@@ -1300,6 +1301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3148-maximum-difference-score-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3148-maximum-difference-score-in-a-grid) |
 | [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/suryasantosh5506/DSA/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/suryasantosh5506/DSA/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
+| [3332-maximum-points-tourist-can-earn](https://github.com/suryasantosh5506/DSA/tree/master/3332-maximum-points-tourist-can-earn) |
 | [3366-minimum-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/3366-minimum-array-sum) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -2110,6 +2112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3044-most-frequent-prime](https://github.com/suryasantosh5506/DSA/tree/master/3044-most-frequent-prime) |
 | [3148-maximum-difference-score-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3148-maximum-difference-score-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3332-maximum-points-tourist-can-earn](https://github.com/suryasantosh5506/DSA/tree/master/3332-maximum-points-tourist-can-earn) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/suryasantosh5506/DSA/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/suryasantosh5506/DSA/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/suryasantosh5506/DSA/tree/master/3462-maximum-sum-with-at-most-k-elements) |
