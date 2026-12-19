@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2195-append-k-integers-with-minimal-sum](https://github.com/suryasantosh5506/DSA/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/suryasantosh5506/DSA/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2212-maximum-points-in-an-archery-competition](https://github.com/suryasantosh5506/DSA/tree/master/2212-maximum-points-in-an-archery-competition) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/suryasantosh5506/DSA/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/suryasantosh5506/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/suryasantosh5506/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -1741,6 +1742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/suryasantosh5506/DSA/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
+| [2212-maximum-points-in-an-archery-competition](https://github.com/suryasantosh5506/DSA/tree/master/2212-maximum-points-in-an-archery-competition) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/suryasantosh5506/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/suryasantosh5506/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -2430,6 +2432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0949-largest-time-for-given-digits](https://github.com/suryasantosh5506/DSA/tree/master/0949-largest-time-for-given-digits) |
 | [1291-sequential-digits](https://github.com/suryasantosh5506/DSA/tree/master/1291-sequential-digits) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/suryasantosh5506/DSA/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [2212-maximum-points-in-an-archery-competition](https://github.com/suryasantosh5506/DSA/tree/master/2212-maximum-points-in-an-archery-competition) |
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/suryasantosh5506/DSA/tree/master/2240-number-of-ways-to-buy-pens-and-pencils) |
 | [2261-k-divisible-elements-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/suryasantosh5506/DSA/tree/master/2310-sum-of-numbers-with-units-digit-k) |
@@ -2514,6 +2517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/suryasantosh5506/DSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/suryasantosh5506/DSA/tree/master/2178-maximum-split-of-positive-even-integers) |
+| [2212-maximum-points-in-an-archery-competition](https://github.com/suryasantosh5506/DSA/tree/master/2212-maximum-points-in-an-archery-competition) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/suryasantosh5506/DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/suryasantosh5506/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
