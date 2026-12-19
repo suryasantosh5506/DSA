@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1914-cyclically-rotating-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/1914-cyclically-rotating-a-grid) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/suryasantosh5506/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/suryasantosh5506/DSA/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/suryasantosh5506/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/suryasantosh5506/DSA/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/suryasantosh5506/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -1258,6 +1259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1774-closest-dessert-cost](https://github.com/suryasantosh5506/DSA/tree/master/1774-closest-dessert-cost) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/suryasantosh5506/DSA/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/suryasantosh5506/DSA/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/suryasantosh5506/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2008-maximum-earnings-from-taxi](https://github.com/suryasantosh5506/DSA/tree/master/2008-maximum-earnings-from-taxi) |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/suryasantosh5506/DSA/tree/master/2019-the-score-of-students-solving-math-expression) |
@@ -1704,6 +1706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/suryasantosh5506/DSA/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/suryasantosh5506/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/suryasantosh5506/DSA/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/suryasantosh5506/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/suryasantosh5506/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -2464,6 +2467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/suryasantosh5506/DSA/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1774-closest-dessert-cost](https://github.com/suryasantosh5506/DSA/tree/master/1774-closest-dessert-cost) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/suryasantosh5506/DSA/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/suryasantosh5506/DSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/suryasantosh5506/DSA/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
@@ -2700,6 +2704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/suryasantosh5506/DSA/tree/master/0473-matchsticks-to-square) |
 | [0638-shopping-offers](https://github.com/suryasantosh5506/DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [2305-fair-distribution-of-cookies](https://github.com/suryasantosh5506/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 ## Game Theory
@@ -2762,6 +2767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/suryasantosh5506/DSA/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/suryasantosh5506/DSA/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/suryasantosh5506/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -3066,4 +3072,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Perfect Matching
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Minimum-Cost Flow
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Flow Network
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/suryasantosh5506/DSA/tree/master/1947-maximum-compatibility-score-sum) |
 <!---LeetCode Topics End-->
