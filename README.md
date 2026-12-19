@@ -570,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0806-number-of-lines-to-write-string](https://github.com/suryasantosh5506/DSA/tree/master/0806-number-of-lines-to-write-string) |
 | [0811-subdomain-visit-count](https://github.com/suryasantosh5506/DSA/tree/master/0811-subdomain-visit-count) |
 | [0820-short-encoding-of-words](https://github.com/suryasantosh5506/DSA/tree/master/0820-short-encoding-of-words) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/suryasantosh5506/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0831-masking-personal-information](https://github.com/suryasantosh5506/DSA/tree/master/0831-masking-personal-information) |
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
@@ -849,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/0792-number-of-matching-subsequences) |
 | [0811-subdomain-visit-count](https://github.com/suryasantosh5506/DSA/tree/master/0811-subdomain-visit-count) |
 | [0820-short-encoding-of-words](https://github.com/suryasantosh5506/DSA/tree/master/0820-short-encoding-of-words) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/suryasantosh5506/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
 | [0854-k-similar-strings](https://github.com/suryasantosh5506/DSA/tree/master/0854-k-similar-strings) |
@@ -1232,6 +1234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/0792-number-of-matching-subsequences) |
 | [0808-soup-servings](https://github.com/suryasantosh5506/DSA/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/suryasantosh5506/DSA/tree/master/0813-largest-sum-of-averages) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/suryasantosh5506/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0845-longest-mountain-in-array](https://github.com/suryasantosh5506/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/suryasantosh5506/DSA/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/suryasantosh5506/DSA/tree/master/0907-sum-of-subarray-minimums) |
