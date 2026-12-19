@@ -402,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
 | [3378-count-connected-components-in-lcm-graph](https://github.com/suryasantosh5506/DSA/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3380-maximum-area-rectangle-with-point-constraints-i](https://github.com/suryasantosh5506/DSA/tree/master/3380-maximum-area-rectangle-with-point-constraints-i) |
+| [3393-count-paths-with-the-given-xor-value](https://github.com/suryasantosh5506/DSA/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suryasantosh5506/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/suryasantosh5506/DSA/tree/master/3462-maximum-sum-with-at-most-k-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/suryasantosh5506/DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -1304,6 +1305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3332-maximum-points-tourist-can-earn](https://github.com/suryasantosh5506/DSA/tree/master/3332-maximum-points-tourist-can-earn) |
 | [3366-minimum-array-sum](https://github.com/suryasantosh5506/DSA/tree/master/3366-minimum-array-sum) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
+| [3393-count-paths-with-the-given-xor-value](https://github.com/suryasantosh5506/DSA/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/suryasantosh5506/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/suryasantosh5506/DSA/tree/master/3693-climbing-stairs-ii) |
@@ -1729,6 +1731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/suryasantosh5506/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/suryasantosh5506/DSA/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3376-minimum-time-to-break-locks-i](https://github.com/suryasantosh5506/DSA/tree/master/3376-minimum-time-to-break-locks-i) |
+| [3393-count-paths-with-the-given-xor-value](https://github.com/suryasantosh5506/DSA/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/suryasantosh5506/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/suryasantosh5506/DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Sliding Window
@@ -2115,6 +2118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3332-maximum-points-tourist-can-earn](https://github.com/suryasantosh5506/DSA/tree/master/3332-maximum-points-tourist-can-earn) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/suryasantosh5506/DSA/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/suryasantosh5506/DSA/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
+| [3393-count-paths-with-the-given-xor-value](https://github.com/suryasantosh5506/DSA/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/suryasantosh5506/DSA/tree/master/3462-maximum-sum-with-at-most-k-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/suryasantosh5506/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/suryasantosh5506/DSA/tree/master/3665-twisted-mirror-path-count) |
