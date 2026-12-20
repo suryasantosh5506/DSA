@@ -681,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/suryasantosh5506/DSA/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/suryasantosh5506/DSA/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2512-reward-top-k-students](https://github.com/suryasantosh5506/DSA/tree/master/2512-reward-top-k-students) |
+| [2522-partition-string-into-substrings-with-values-at-most-k](https://github.com/suryasantosh5506/DSA/tree/master/2522-partition-string-into-substrings-with-values-at-most-k) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/suryasantosh5506/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/suryasantosh5506/DSA/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/suryasantosh5506/DSA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
@@ -1327,6 +1328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/suryasantosh5506/DSA/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
 | [2370-longest-ideal-subsequence](https://github.com/suryasantosh5506/DSA/tree/master/2370-longest-ideal-subsequence) |
 | [2400-number-of-ways-to-reach-a-position-after-exactly-k-steps](https://github.com/suryasantosh5506/DSA/tree/master/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps) |
+| [2522-partition-string-into-substrings-with-values-at-most-k](https://github.com/suryasantosh5506/DSA/tree/master/2522-partition-string-into-substrings-with-values-at-most-k) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/suryasantosh5506/DSA/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/suryasantosh5506/DSA/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/suryasantosh5506/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -1590,6 +1592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2384-largest-palindromic-number](https://github.com/suryasantosh5506/DSA/tree/master/2384-largest-palindromic-number) |
 | [2405-optimal-partition-of-string](https://github.com/suryasantosh5506/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2457-minimum-addition-to-make-integer-beautiful](https://github.com/suryasantosh5506/DSA/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
+| [2522-partition-string-into-substrings-with-values-at-most-k](https://github.com/suryasantosh5506/DSA/tree/master/2522-partition-string-into-substrings-with-values-at-most-k) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/suryasantosh5506/DSA/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/suryasantosh5506/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2708-maximum-strength-of-a-group](https://github.com/suryasantosh5506/DSA/tree/master/2708-maximum-strength-of-a-group) |
