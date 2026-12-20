@@ -511,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2109-adding-spaces-to-a-string](https://github.com/suryasantosh5506/DSA/tree/master/2109-adding-spaces-to-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/suryasantosh5506/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/suryasantosh5506/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/suryasantosh5506/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2540-minimum-common-value](https://github.com/suryasantosh5506/DSA/tree/master/2540-minimum-common-value) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/suryasantosh5506/DSA/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2938-separate-black-and-white-balls](https://github.com/suryasantosh5506/DSA/tree/master/2938-separate-black-and-white-balls) |
@@ -666,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suryasantosh5506/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/suryasantosh5506/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/suryasantosh5506/DSA/tree/master/2288-apply-discount-to-prices) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/suryasantosh5506/DSA/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/suryasantosh5506/DSA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2370-longest-ideal-subsequence](https://github.com/suryasantosh5506/DSA/tree/master/2370-longest-ideal-subsequence) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/suryasantosh5506/DSA/tree/master/2375-construct-smallest-number-from-di-string) |
