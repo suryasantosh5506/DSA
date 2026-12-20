@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0904-fruit-into-baskets](https://github.com/suryasantosh5506/DSA/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/suryasantosh5506/DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [0916-word-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0916-word-subsets) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
 | [0937-reorder-data-in-log-files](https://github.com/suryasantosh5506/DSA/tree/master/0937-reorder-data-in-log-files) |
 | [0946-validate-stack-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0946-validate-stack-sequences) |
@@ -590,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/suryasantosh5506/DSA/tree/master/0856-score-of-parentheses) |
 | [0890-find-and-replace-pattern](https://github.com/suryasantosh5506/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0916-word-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/suryasantosh5506/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/suryasantosh5506/DSA/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0937-reorder-data-in-log-files](https://github.com/suryasantosh5506/DSA/tree/master/0937-reorder-data-in-log-files) |
@@ -876,6 +878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/suryasantosh5506/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0904-fruit-into-baskets](https://github.com/suryasantosh5506/DSA/tree/master/0904-fruit-into-baskets) |
+| [0916-word-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0916-word-subsets) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/suryasantosh5506/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/suryasantosh5506/DSA/tree/master/0952-largest-component-size-by-common-factor) |
