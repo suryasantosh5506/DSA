@@ -672,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/suryasantosh5506/DSA/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2512-reward-top-k-students](https://github.com/suryasantosh5506/DSA/tree/master/2512-reward-top-k-students) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/suryasantosh5506/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
+| [2712-minimum-cost-to-make-all-characters-equal](https://github.com/suryasantosh5506/DSA/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/suryasantosh5506/DSA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [2833-furthest-point-from-origin](https://github.com/suryasantosh5506/DSA/tree/master/2833-furthest-point-from-origin) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/suryasantosh5506/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -1316,6 +1317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2597-the-number-of-beautiful-subsets](https://github.com/suryasantosh5506/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/suryasantosh5506/DSA/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2708-maximum-strength-of-a-group](https://github.com/suryasantosh5506/DSA/tree/master/2708-maximum-strength-of-a-group) |
+| [2712-minimum-cost-to-make-all-characters-equal](https://github.com/suryasantosh5506/DSA/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2745-construct-the-longest-new-string](https://github.com/suryasantosh5506/DSA/tree/master/2745-construct-the-longest-new-string) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/suryasantosh5506/DSA/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/suryasantosh5506/DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
@@ -1573,6 +1575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2530-maximal-score-after-applying-k-operations](https://github.com/suryasantosh5506/DSA/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/suryasantosh5506/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2708-maximum-strength-of-a-group](https://github.com/suryasantosh5506/DSA/tree/master/2708-maximum-strength-of-a-group) |
+| [2712-minimum-cost-to-make-all-characters-equal](https://github.com/suryasantosh5506/DSA/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/suryasantosh5506/DSA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [2745-construct-the-longest-new-string](https://github.com/suryasantosh5506/DSA/tree/master/2745-construct-the-longest-new-string) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/suryasantosh5506/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
