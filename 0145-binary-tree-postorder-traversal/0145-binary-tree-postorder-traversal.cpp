@@ -11,32 +11,18 @@
  */
 class Solution {
 public:
+
+    vector<int>ans;
+
+    void postorder(TreeNode* root){
+        if(!root) return;
+        postorder(root->left);
+        postorder(root->right);
+        ans.emplace_back(root->val);
+    }
+
     vector<int> postorderTraversal(TreeNode* root) {
-        vector<int>ans;
-        stack<TreeNode*>st;
-
-        while(!st.empty() || root!=nullptr){
-            if(root!=nullptr){
-                st.push(root);
-                root=root->left;
-            }else{
-                TreeNode* top=st.top()->right;
-
-                if(top==nullptr){
-                    top=st.top();
-                    st.pop();
-                    ans.emplace_back(top->val);
-
-                    while(!st.empty() && top==st.top()->right){
-                        top=st.top();
-                        st.pop();
-                        ans.emplace_back(top->val);
-                    }
-                }else{
-                    root=top;
-                }
-            }
-        }
+        postorder(root);
         return ans;
     }
 };
