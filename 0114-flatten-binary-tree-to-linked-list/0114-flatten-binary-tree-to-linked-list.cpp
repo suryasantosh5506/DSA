@@ -15,7 +15,6 @@ public:
         if(!root) return;
         stack<TreeNode*>st;
         st.push(root);
-
         while(!st.empty()){
             auto top=st.top();
             st.pop();
