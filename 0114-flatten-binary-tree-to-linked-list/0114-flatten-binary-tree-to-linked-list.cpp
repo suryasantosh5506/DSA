@@ -11,19 +11,19 @@
  */
 class Solution {
 public:
-    void flatten(TreeNode* root) {
+
+    TreeNode* prev;
+
+    void solution(TreeNode* root){
         if(!root) return;
-        stack<TreeNode*>st;
-        st.push(root);
-        while(!st.empty()){
-            auto top=st.top();
-            st.pop();
+        solution(root->right);
+        solution(root->left);
+        root->left=nullptr;
+        root->right=prev;
+        prev=root;
+    }
 
-            if(top->right) st.push(top->right);
-            if(top->left) st.push(top->left);
-
-            top->left=nullptr;
-            top->right=(st.empty())?nullptr:st.top();
-        }
+    void flatten(TreeNode* root) {
+        solution(root);
     }
 };
