@@ -10,35 +10,37 @@
  * };
  */
 
-class Ans{
+class Node{
 public:
+    int sum=0;
+    int maxi=INT_MIN;
+    int mini=INT_MAX;
 
-    int sum;
-    int mini;
-    int maxi;
-
-    Ans(int sum,int mini,int maxi){
-        this->sum=sum;
-        this->mini=mini;
-        this->maxi=maxi;
+    Node(int val,int mi,int ma){
+        sum=val;
+        mini=mi;
+        maxi=ma;
     }
 };
 
 class Solution {
 public:
 
+    int maxi=0;
+
+    Node* solution(TreeNode* root){
+        if(!root) return new Node(0,INT_MAX,INT_MIN);
+        auto l=solution(root->left);
+        auto r=solution(root->right);
+        if(l->maxi<root->val && root->val<r->mini){
+            int sum=root->val+l->sum+r->sum;
+            maxi=max(maxi,sum);
+            return new Node(sum,min(l->mini,root->val),max(r->maxi,root->val));
+        }
+        return new Node(0,INT_MIN,INT_MAX);
+    }
+
     int maxSumBST(TreeNode* root) {
-        int maxi=0;
-        function<Ans(TreeNode*)> solution=[&](TreeNode* root){
-            if(!root) return Ans(0,INT_MAX,INT_MIN);
-            auto left=solution(root->left);
-            auto right=solution(root->right);
-            if(!(root->val>left.maxi && root->val<right.mini)){
-                return Ans(max(left.sum,right.sum),INT_MIN,INT_MAX);
-            }
-            maxi=max(maxi,root->val+left.sum+right.sum);
-            return Ans(root->val+left.sum+right.sum,min(root->val,left.mini),max(root->val,right.maxi));
-        };
         solution(root);
         return maxi;
     }
