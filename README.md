@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0904-fruit-into-baskets](https://github.com/suryasantosh5506/DSA/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/suryasantosh5506/DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [0910-smallest-range-ii](https://github.com/suryasantosh5506/DSA/tree/master/0910-smallest-range-ii) |
 | [0916-word-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0916-word-subsets) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
 | [0934-shortest-bridge](https://github.com/suryasantosh5506/DSA/tree/master/0934-shortest-bridge) |
@@ -1185,6 +1186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0789-escape-the-ghosts](https://github.com/suryasantosh5506/DSA/tree/master/0789-escape-the-ghosts) |
 | [0808-soup-servings](https://github.com/suryasantosh5506/DSA/tree/master/0808-soup-servings) |
 | [0877-stone-game](https://github.com/suryasantosh5506/DSA/tree/master/0877-stone-game) |
+| [0910-smallest-range-ii](https://github.com/suryasantosh5506/DSA/tree/master/0910-smallest-range-ii) |
 | [0952-largest-component-size-by-common-factor](https://github.com/suryasantosh5506/DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [0991-broken-calculator](https://github.com/suryasantosh5506/DSA/tree/master/0991-broken-calculator) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/suryasantosh5506/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -1495,6 +1497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0846-hand-of-straights](https://github.com/suryasantosh5506/DSA/tree/master/0846-hand-of-straights) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/suryasantosh5506/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0910-smallest-range-ii](https://github.com/suryasantosh5506/DSA/tree/master/0910-smallest-range-ii) |
 | [0937-reorder-data-in-log-files](https://github.com/suryasantosh5506/DSA/tree/master/0937-reorder-data-in-log-files) |
 | [0948-bag-of-tokens](https://github.com/suryasantosh5506/DSA/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/suryasantosh5506/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -1604,6 +1607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/suryasantosh5506/DSA/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/suryasantosh5506/DSA/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/suryasantosh5506/DSA/tree/master/0860-lemonade-change) |
+| [0910-smallest-range-ii](https://github.com/suryasantosh5506/DSA/tree/master/0910-smallest-range-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/suryasantosh5506/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/suryasantosh5506/DSA/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/suryasantosh5506/DSA/tree/master/0954-array-of-doubled-pairs) |
