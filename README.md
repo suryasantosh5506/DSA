@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/suryasantosh5506/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0916-word-subsets](https://github.com/suryasantosh5506/DSA/tree/master/0916-word-subsets) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
+| [0934-shortest-bridge](https://github.com/suryasantosh5506/DSA/tree/master/0934-shortest-bridge) |
 | [0937-reorder-data-in-log-files](https://github.com/suryasantosh5506/DSA/tree/master/0937-reorder-data-in-log-files) |
 | [0946-validate-stack-sequences](https://github.com/suryasantosh5506/DSA/tree/master/0946-validate-stack-sequences) |
 | [0948-bag-of-tokens](https://github.com/suryasantosh5506/DSA/tree/master/0948-bag-of-tokens) |
@@ -1978,6 +1979,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/suryasantosh5506/DSA/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/suryasantosh5506/DSA/tree/master/0897-increasing-order-search-tree) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
+| [0934-shortest-bridge](https://github.com/suryasantosh5506/DSA/tree/master/0934-shortest-bridge) |
 | [0938-range-sum-of-bst](https://github.com/suryasantosh5506/DSA/tree/master/0938-range-sum-of-bst) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/suryasantosh5506/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/suryasantosh5506/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -2071,6 +2073,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/suryasantosh5506/DSA/tree/master/0886-possible-bipartition) |
 | [0919-complete-binary-tree-inserter](https://github.com/suryasantosh5506/DSA/tree/master/0919-complete-binary-tree-inserter) |
 | [0924-minimize-malware-spread](https://github.com/suryasantosh5506/DSA/tree/master/0924-minimize-malware-spread) |
+| [0934-shortest-bridge](https://github.com/suryasantosh5506/DSA/tree/master/0934-shortest-bridge) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/suryasantosh5506/DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/suryasantosh5506/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/suryasantosh5506/DSA/tree/master/0994-rotting-oranges) |
@@ -2203,6 +2206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0741-cherry-pickup](https://github.com/suryasantosh5506/DSA/tree/master/0741-cherry-pickup) |
 | [0778-swim-in-rising-water](https://github.com/suryasantosh5506/DSA/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/suryasantosh5506/DSA/tree/master/0835-image-overlap) |
+| [0934-shortest-bridge](https://github.com/suryasantosh5506/DSA/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/suryasantosh5506/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/suryasantosh5506/DSA/tree/master/1020-number-of-enclaves) |
 | [1034-coloring-a-border](https://github.com/suryasantosh5506/DSA/tree/master/1034-coloring-a-border) |
