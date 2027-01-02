@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0811-subdomain-visit-count](https://github.com/suryasantosh5506/DSA/tree/master/0811-subdomain-visit-count) |
 | [0813-largest-sum-of-averages](https://github.com/suryasantosh5506/DSA/tree/master/0813-largest-sum-of-averages) |
 | [0820-short-encoding-of-words](https://github.com/suryasantosh5506/DSA/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/suryasantosh5506/DSA/tree/master/0822-card-flipping-game) |
 | [0826-most-profit-assigning-work](https://github.com/suryasantosh5506/DSA/tree/master/0826-most-profit-assigning-work) |
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0835-image-overlap](https://github.com/suryasantosh5506/DSA/tree/master/0835-image-overlap) |
@@ -906,6 +907,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/suryasantosh5506/DSA/tree/master/0792-number-of-matching-subsequences) |
 | [0811-subdomain-visit-count](https://github.com/suryasantosh5506/DSA/tree/master/0811-subdomain-visit-count) |
 | [0820-short-encoding-of-words](https://github.com/suryasantosh5506/DSA/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/suryasantosh5506/DSA/tree/master/0822-card-flipping-game) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/suryasantosh5506/DSA/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0833-find-and-replace-in-string](https://github.com/suryasantosh5506/DSA/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/suryasantosh5506/DSA/tree/master/0839-similar-string-groups) |
